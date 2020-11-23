@@ -1,10 +1,10 @@
 **MINIMUM VIABLE PRODUCT FEATURES (MVP)**
-Books
-Bookshelves
-Reviews/Ratings
-Read Status (will read, have read, etc.)
-**Bonus:** Search across multiple models
-**Bonus:** Tags
+- Books
+- Bookshelves
+- Reviews/Ratings
+- Read Status (will read, have read, etc.)
+- **Bonus:** Search across multiple models
+- **Bonus:** Tags
 
 POSSIBLE FEATURES
 - Sorting into Genre Lists 
