@@ -5,7 +5,7 @@
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
 | id           	| integer  	| PK       	|
-| name         	| String   	| not null 	|
+| name         	| string   	| not null 	|
 | description  	| text     	|          	|
 | releaseDate  	| date     	| not null 	|
 | pageCount    	| integer  	| not null 	|
@@ -101,6 +101,6 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
-| userId  	| Integer     	| not null, ref: (user(id))     |
-| friendId      | Integer       | not null, ref: (user(id))     |
+| id           	| integer  	| PK       	|
+| userId  	| integer     	| not null, ref: (user(id))     |
+| friendId      | integer       | not null, ref: (user(id))     |
