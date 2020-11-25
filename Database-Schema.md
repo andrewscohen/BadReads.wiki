@@ -4,10 +4,10 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
+| id           	| integer  	| PK       	|
 | name         	| String   	| not null 	|
-| description  	| Text     	|          	|
-| releaseDate  	| Date     	| not null 	|
+| description  	| text     	|          	|
+| releaseDate  	| date     	| not null 	|
 | pageCount    	| integer  	| not null 	|
 | publisherId  	| integer  	| not null, ref: (publisher(id)) 	|
 | bookAuthorId 	| integer  	| not null, ref: (bookAuthor(id))	|
@@ -19,12 +19,12 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
-| review  	| Text     	|  	|
+| id           	| integer  	| PK       	|
+| review  	| text     	|  	|
 | rating    	| integer  	|  	|
 | status  	| isIn : [haveRead, reading, wantToRead], maybe 2 states  | not null	|
-| userId        | Integer   	| not null, ref: (user(id)) 	|
-| bookId  	| Integer     	| not null, ref: (book(id))   	|
+| userId        | integer   	| not null, ref: (user(id)) 	|
+| bookId  	| integer     	| not null, ref: (book(id))   	|
 
 ---
 *Users Table*
@@ -32,9 +32,9 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
-| name  	| String     	| not null, unique |
-| email    	| String(email?)| not null, unique |
+| id           	| integer  	| PK       	|
+| name  	| string     	| not null, unique |
+| email    	| string(email?)| not null, unique |
 | password  	| bytea | not null	|
 
 ---
@@ -43,8 +43,8 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
-| name  	| String     	| not null      |
+| id           	| integer  	| PK       	|
+| name  	| string     	| not null      |
 
 ---
 *Genres Table*
@@ -52,7 +52,7 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
+| id           	| integer  	| PK       	|
 | name  	| String     	| not null      |
 
 ---
@@ -61,9 +61,9 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
-| authorId  	| Integer     	| not null, ref: (author(id))     |
-| genreId       | Integer       | not null, ref: (genre(id))      |
+| id           	| integer  	| PK       	|
+| authorId  	| integer     	| not null, ref: (author(id))     |
+| genreId       | integer       | not null, ref: (genre(id))      |
 
 ---
 *BookGenres Table*
@@ -71,9 +71,9 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
-| bookId  	| Integer     	| not null, ref: (book(id))      |
-| genreId       | Integer       | not null, ref: (genre(id))     |
+| id           	| integer  	| PK       	|
+| bookId  	| integer     	| not null, ref: (book(id))      |
+| genreId       | integer       | not null, ref: (genre(id))     |
 
 ---
 *BookAuthors Table*
@@ -81,9 +81,9 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
-| bookId  	| Integer     	| not null, ref: (book(id))      |
-| authorId      | Integer       | not null, ref: (author(id))    |
+| id           	| integer  	| PK       	|
+| bookId  	| integer     	| not null, ref: (book(id))      |
+| authorId      | integer       | not null, ref: (author(id))    |
 
 ---
 *Publishers Table*
@@ -91,9 +91,9 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| id           	| Integer  	| PK       	|
-| name 	        | String     	| not null, unique |
-| location      | String        | not null         |
+| id           	| integer  	| PK       	|
+| name 	        | string     	| not null, unique |
+| location      | string        | not null         |
 
 ---
 *Friends Table*
