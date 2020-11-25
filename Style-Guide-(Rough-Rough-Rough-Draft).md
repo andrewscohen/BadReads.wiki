@@ -45,7 +45,6 @@
         - They are not actions
 
 ### Method/Function Names
-
     - Written in camelCase
         - Ex: cookieParser(), toString()
 
