@@ -22,7 +22,7 @@
 | id           	| Integer  	| PK       	|
 | review  	| Text     	|  	|
 | rating    	| integer  	|  	|
-| status  	| isIn : [haveRead, reading, wantToRead]  | not null	|
+| status  	| isIn : [haveRead, reading, wantToRead], maybe 2 states  | not null	|
 | userId        | Integer   	| not null, ref: (user(id)) 	|
 | bookId  	| Integer     	| not null, ref: (book(id))   	|
 
