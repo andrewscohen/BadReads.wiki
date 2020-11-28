@@ -1,5 +1,5 @@
 ---
-*Books Table*
+`*Books Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -14,7 +14,7 @@
 | `bookGenreId`  	| integer  	| not null , ref: (bookGenre(id))	|
 
 ---
-*UserBooks Table*
+`*UserBooks Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -27,7 +27,7 @@
 | `bookId`  	| integer     	| not null, ref: (book(id))   	|
 
 ---
-*Users Table*
+`*Users Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -38,7 +38,7 @@
 | `password`  	| bytea | not null	|
 
 ---
-*Authors Table*
+`*Authors Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -47,7 +47,7 @@
 | `name`  	| string     	| not null      |
 
 ---
-*Genres Table*
+`*Genres Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -56,7 +56,7 @@
 | `name`  	| String     	| not null      |
 
 ---
-*AuthorGenres Table*
+`*AuthorGenres Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -66,7 +66,7 @@
 | `genreId`       | integer       | not null, ref: (genre(id))      |
 
 ---
-*BookGenres Table*
+`*BookGenres Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -76,7 +76,7 @@
 | `genreId`       | integer       | not null, ref: (genre(id))     |
 
 ---
-*BookAuthors Table*
+`*BookAuthors Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -86,7 +86,7 @@
 | `authorId`      | integer       | not null, ref: (author(id))    |
 
 ---
-*Publishers Table*
+`*Publishers Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -96,7 +96,7 @@
 | `location`      | string        | not null         |
 
 ---
-*Friends Table*
+`*Friends Table*`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
