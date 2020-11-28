@@ -1,5 +1,5 @@
 ---
-`*Books Table*`
+*`Books Table`*
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
