@@ -1,36 +1,3 @@
-EXAMPLE:
-"As a (INSERT ROLE HERE),
-I want to (INSERT ACTION HERE),
-so that I can (INSERT REASON HERE)".
-
-"As a reader who likes bad books,
-I want to follow bad authors ,
-so that I can read more bad books".
-
-"As a computer user,
-I want to be able to log into an account on this website,
-so that I can save the bad books I've read and the bad books I want to read."
-
-"As a bad book reader
-I want to be able to display my favorite worst books,
-so that I can share with all my friends"
-
-"As someone that enjoys comically bad things, like Nicolas Cage Films,
-I want to be able to find the most ridiculous books available,
-so that I can mock and make memes out of them."
-
-"As a bad reads reviewer,
-I want to be able to discuss bad books in a genre, bad authors and individual bad books,
-so that I can satisfy my need to mock things publicly."
-
-"As a bad book reader,
-I want to be able to find kindred spirits who hate similar things,
-so that I can start to fill the bottomless pit of emptiness that occupies the place where my heart should be."
-
-"As someone who is an active reader,
-I want to be able to track what I'm reading and what I want to read,
-so I can engage with reading"
-
 # General User Not Logged In
 
 ---
@@ -98,31 +65,31 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 ## Login Acceptance Criteria
 
-1. _Given_ that I'm a logged-out user
+1. **Given** that I'm a logged-out user
 
-   - _When_ I'm on the /login route
-   - _Then_ there will be a login form with an email and password field and a "Login" button to submit the form.
+   - **When** I'm on the /login route
+   - **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
 
-2. _When_ I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
+2. **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
 
-   - _Then_ at the top of the form, I will see a message User authentication failed. Please try again.
+   - **Then** at the top of the form, I will see a message User authentication failed. Please try again.
 
-3. _When_ I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+3. **When** I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
 
-   - _Then_ at the top of the form, I will see a message User authentication failed. Please try again.
+   - **Then** at the top of the form, I will see a message User authentication failed. Please try again.
 
-4. _When_ I try to fill out the form with a valid email and password and press Enter or press the "Login" button
+4. **When** I try to fill out the form with a valid email and password and press Enter or press the "Login" button
 
-   - _Then_ I will be redirected to the homepage at the "/" route.
+   - **Then** I will be redirected to the homepage at the "/" route.
 
-5. _Given_ that I am a logged-in user
+5. **Given** that I am a logged-in user
 
-   - _When_ I refresh the homepage at the "/" route
-   - _Then_ I will still be logged in
+   - **When** I refresh the homepage at the "/" route
+   - **Then** I will still be logged in
 
-6. _Given_ that I am an unathorized user
-   - _When_ I am at the "/login" route
-   - _Then_ I can click a button to register an account at the "/register" route
+6. **Given** that I am an unathorized user
+   - **When** I am at the "/login" route
+   - **Then** I can click a button to register an account at the "/register" route
 
 # Signup
 
@@ -163,26 +130,26 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 
 ## Signup Acceptance Criteria
 
-1. _Given_ that I'm a user who has not signed up yet and
+1. **Given** that I'm a user who has not signed up yet and
 
-   - _When_ I'm on the /signup route
-   - _Then_ there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
+   - **When** I'm on the /signup route
+   - **Then** there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
 
-2. _When_ I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
+2. **When** I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
 
-   - _Then_ at the top of the form, I will see a red message User with that email or username already exists.
+   - **Then** at the top of the form, I will see a red message User with that email or username already exists.
 
-3. _When_ I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
+3. **When** I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
 
-   - _Then_ at the top of the form, I will see a red message Password must be at least 6 characters long.
+   - **Then** at the top of the form, I will see a red message Password must be at least 6 characters long.
 
-4. _When_ I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
+4. **When** I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
 
-   - _Then_ I will be redirected to the homepage at the / route.
+   - **Then** I will be redirected to the homepage at the / route.
 
-5. _Given_ that I am a user that just signed up
-   - _When_ I refresh the homepage at the / route
-   - _Then_ I will still be logged in
+5. **Given** that I am a user that just signed up
+   - **When** I refresh the homepage at the / route
+   - **Then** I will still be logged in
 
 # Demo User
 
@@ -225,17 +192,19 @@ As a first-time user who just wants to demo Bluebird, I want to be able to try o
 
 ## Demo User Acceptance Criteria
 
-1. _Given_ that I'm a logged-out user
+1. **Given** that I'm a logged-out user
 
-   - _When_ I'm on the /login route
-   - _Then_ there will be a login form with an email and password field and a "Login" button to submit the form.
+   - **When** I'm on the /login route
+   - **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
 
-2. _Given_ that I am a logged-in user
+2. **Given** that I am a logged-in user
 
-   - _When_ I refresh the homepage at the "/" route
-   - _Then_ I will still be logged in
+   - **When** I refresh the homepage at the "/" route
+   - **Then** I will still be logged in
 
 # Logout
+
+---
 
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 
@@ -251,15 +220,15 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 ## Logout Acceptance Criteria
 
-1. _Given_ that im a logged-in user
+1. **Given** that im a logged-in user
 
-   - _when_ I hit the logout button
-   - _then_ the server will activate the '/logout' path and redirect to home page as unathorized user
+   - **When** I hit the logout button
+   - **Then** the server will activate the '/logout' path and redirect to home page as unathorized user
 
-2. _Given_ that im a logged-in user
+2. **Given** that im a logged-in user
 
-   - _when_ I hit the logout button
-   - _then_ the server will redirect to the root '/' route
+   - **When** I hit the logout button
+   - **Then** the server will redirect to the root '/' route
 
 # Books
 
@@ -286,17 +255,17 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 ## Book Acceptance Criteria
 
-1. _Given_ that a user wants to find a book
+1. **Given** that a user wants to find a book
 
    - when the book is searched for and it exists
    - then the book will show up in search results
 
-2. _Given_ that a user wants to find a book
+2. **Given** that a user wants to find a book
 
    - when the book is opened
    - then it will display the pertinent information such as title, user reviews, releaste date, page count, author, genre, rating, description
 
-3. _Given_ that a uses searches for a book that doesnt exist
+3. **Given** that a uses searches for a book that doesnt exist
 
    - when the book is searched for
    - then a error message saying the book does not exist shows up instead of a book
@@ -337,27 +306,27 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 ## Bookshelf Acceptance Criteria
 
-1. _Given_ that a user wants to add a book to their bookshelf
+1. **Given** that a user wants to add a book to their bookshelf
 
    - when the book is added to bookshelf
    - then the website does a patch(?) request
 
-2. _Given_ that a user wants to access their bookshelf
+2. **Given** that a user wants to access their bookshelf
 
    - when the user clicks on their bookshelf link
    - then the website redirects to /get-user-books/:userId
 
-3. _Given_ that a user wants to delete a book off of their bookshelf
+3. **Given** that a user wants to delete a book off of their bookshelf
 
    - when the user deletes the book they no longer want from their bookshelf
    - then badreads will make a delete request and delete that book from the bookself
 
-4. _Given_ that a user wants to edit their rating/review/shelf
+4. **Given** that a user wants to edit their rating/review/shelf
 
    - when the user tries to delete any of these things
    - then the bookshelf will patch the new information over the existing information displayed on the bookshelf
 
-5. _Given_ that a user wants to sort their books by rating/shelf
+5. **Given** that a user wants to sort their books by rating/shelf
 
    - when the user sorts the bookshelf by these criteria
    - then SELECT (all books) ORDER BY (rating/shelf)
@@ -368,7 +337,7 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 ## Rating Questions
 
-- who will be able to create reviews
+- who will be able to create ratings
 
   - authenticated users only
 
@@ -382,12 +351,12 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 ## Rating Acceptance Criteria
 
-1. _Given_ that a user wants to create a rating for a book
+1. **Given** that a user wants to create a rating for a book
 
    - when a user creates a rating for a book
    - then a rating will be created and the book is added to the user's bookshelf if it doesn't already exist
 
-2. _Given_ that someone wants to see reviews about a book
+2. **Given** that someone wants to see reviews about a book
 
    - when that someone goes to the book page
    - then the average ratings
@@ -396,6 +365,37 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 ---
 
+As a user who wants to share my opinion on the quality of bad books, I want to be able to leave a review about books that I have read, so I can engage with the community of bad books readers.
+
 ## Review Questions
 
+- Who will be able to create reviews about bad books?
+  - Authorized users will be able to create reviews about books they have read.
+- Where will reviews be displayed
+  - They will be displayed on the books page and on the individual users bookshelf.
+- When you leave a review how long can it be?
+  - No character limit on reviews.
+- Are we moderating comments?
+  - No Cursing. (bonus feature to implement profanity filter)
+- How do you submit a review?
+  - By pressing a submit button.
+- After posting a review can you edit or delete it.
+  - Yes, through an option on your personal page.
+- What order should reviews be listed in?
+  - They should be listed in most recent descending.
+  - Add other options to sort reviews as a bonus feature.
+
 ## Review Acceptance Criteria
+
+1. **Given** that the user wants to leave a review
+   - **when** they create a review
+   - **then** app.post() that method to the server and append the review to the list of reviews for the book as well as the users bookshelf.
+2. **Given** that the user has not read a book
+   - **when** the user wants to review that book
+   - **then** they cannot review that book. (or add a bonus feature that labels them a reviewer by book cover)
+3. **Given** when a user posts a review
+   - **when** that user tries to include forbidden language
+   - **then** that review will not be posted.
+4. **Given** when a user reports a comment
+   - **when** 10 unique users report that comment
+   - **then** that comment is removed.
