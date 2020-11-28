@@ -1,5 +1,5 @@
 ---
-*`Books Table`*
+`Books Table`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
@@ -27,7 +27,7 @@
 | `bookId`  	| integer     	| not null, ref: (book(id))   	|
 
 ---
-`*Users Table*`
+`Users Table`
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
