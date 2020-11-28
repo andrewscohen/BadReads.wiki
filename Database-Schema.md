@@ -1,6 +1,5 @@
 ![Database schema](https://user-images.githubusercontent.com/67562159/100524977-ead4e200-318a-11eb-8b68-af9982f2a8a0.png)
 
-
 ---
 `Books`
 ---
