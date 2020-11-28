@@ -4,7 +4,7 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| `id`           	| integer  	| PK       	|
+| `id`           	| integer  	| not null, primary key       	|
 | `name`         	| string   	| not null 	|
 | `description`  	| text     	|          	|
 | `releaseDate`  	| date     	| not null 	|
@@ -19,7 +19,7 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| `id`           	| integer  	| PK       	|
+| `id`           	| integer  	| not null, primary key       	|
 | `review`  	| text     	|  	|
 | `rating`    	| integer  	|  	|
 | `status`  	| isIn : [haveRead, reading, wantToRead], maybe 2 states  | not null	|
@@ -43,7 +43,7 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| `id`           	| integer  	| PK       	|
+| `id`           	| integer  	| not null, primary key        	|
 | `name`  	| string     	| not null      |
 
 ---
@@ -61,7 +61,7 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| `id`           	| integer  	| PK       	|
+| `id`           	| integer  	| not null, primary key       	|
 | `authorId`  	| integer     	| not null, ref: (author(id))     |
 | `genreId`       | integer       | not null, ref: (genre(id))      |
 
@@ -71,7 +71,7 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| `id`           	| integer  	| PK       	|
+| `id`           	| integer  	| not null, primary key        	|
 | `bookId`  	| integer     	| not null, ref: (book(id))      |
 | `genreId`       | integer       | not null, ref: (genre(id))     |
 
@@ -81,7 +81,7 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| `id`           	| integer  	| PK       	|
+| `id`           	| integer  	| not null, primary key        	|
 | `bookId`  	| integer     	| not null, ref: (book(id))      |
 | `authorId`      | integer       | not null, ref: (author(id))    |
 
@@ -91,7 +91,7 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| `id`           	| integer  	| PK       	|
+| `id`           	| integer  	| not null, primary key        	|
 | `name` 	        | string     	| not null, unique |
 | `location`      | string        | not null         |
 
@@ -101,6 +101,6 @@
 
 | **Name**      | **DataType** 	| **Details**  	|
 |--------------	|----------	|----------	|
-| `id`           	| integer  	| PK       	|
+| `id`           	| integer  	|  not null, primary key       	|
 | `userId`  	| integer     	| not null, ref: (user(id))     |
 | `friendId`      | integer       | not null, ref: (user(id))     |
