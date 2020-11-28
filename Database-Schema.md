@@ -12,6 +12,13 @@
 | `publisherId`  	| integer  	| not null, ref: (publisher(id)) 	|
 | `bookAuthorId` 	| integer  	| not null, ref: (bookAuthor(id))	|
 | `bookGenreId`  	| integer  	| not null , ref: (bookGenre(id))	|
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
+
+* 
+
+
+
 
 ---
 `UserBooks`
@@ -25,6 +32,8 @@
 | `status`  	| isIn : [haveRead, reading, wantToRead], maybe 2 states  | not null	|
 | `userId`        | integer   	| not null, ref: (user(id)) 	|
 | `bookId`  	| integer     	| not null, ref: (book(id))   	|
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
 
 ---
 `Users`
@@ -36,6 +45,8 @@
 | `name`  	| string     	| not null, unique |
 | `email`    	| string(email?)| not null, unique |
 | `password`  	| bytea | not null	|
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
 
 ---
 `Authors`
@@ -45,6 +56,8 @@
 |--------------	|----------	|----------	|
 | `id`           	| integer  	| not null, primary key        	|
 | `name`  	| string     	| not null      |
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
 
 ---
 `Genres`
@@ -54,6 +67,8 @@
 |--------------	|----------	|----------	|
 | `id`           	| integer  	| PK       	|
 | `name`  	| String     	| not null      |
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
 
 ---
 `AuthorGenres`
@@ -64,6 +79,8 @@
 | `id`           	| integer  	| not null, primary key       	|
 | `authorId`  	| integer     	| not null, ref: (author(id))     |
 | `genreId`       | integer       | not null, ref: (genre(id))      |
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
 
 ---
 `BookGenres`
@@ -74,6 +91,8 @@
 | `id`           	| integer  	| not null, primary key        	|
 | `bookId`  	| integer     	| not null, ref: (book(id))      |
 | `genreId`       | integer       | not null, ref: (genre(id))     |
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
 
 ---
 `BookAuthors`
@@ -84,6 +103,8 @@
 | `id`           	| integer  	| not null, primary key        	|
 | `bookId`  	| integer     	| not null, ref: (book(id))      |
 | `authorId`      | integer       | not null, ref: (author(id))    |
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
 
 ---
 `Publishers`
@@ -94,6 +115,8 @@
 | `id`           	| integer  	| not null, primary key        	|
 | `name` 	        | string     	| not null, unique |
 | `location`      | string        | not null         |
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
 
 ---
 `Friends`
@@ -104,3 +127,5 @@
 | `id`           	| integer  	|  not null, primary key       	|
 | `userId`  	| integer     	| not null, ref: (user(id))     |
 | `friendId`      | integer       | not null, ref: (user(id))     |
+| `createdAt`  	| datetime  	| not null |
+| `updatedAt`  	| datetime  	| not null |
