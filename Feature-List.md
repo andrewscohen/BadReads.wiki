@@ -8,7 +8,8 @@
 ---
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in
+
 
 ## 3. Books
 ---
