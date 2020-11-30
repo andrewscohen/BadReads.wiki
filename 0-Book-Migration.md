@@ -1,16 +1,16 @@
 # Book Table
 ---
-## Books Migration Generate Code
+## Migration Generate Code
 ```javascript
 enter code here
 ```
 
-## Books Migration File Code
+## Migration File Code
 ```javascript
 enter code here
 ```
 
-## Books Models File Code
+## Models File Code
 ```javascript
 enter code here
 ```
