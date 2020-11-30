@@ -1,4 +1,4 @@
-# Database Migrations
+# Book Table
 ---
 ## Books Migration Generate Code
 ```javascript
