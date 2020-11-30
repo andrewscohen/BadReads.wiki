@@ -2,7 +2,7 @@
 ---
 ## Migration Generate Code
 ```javascript
-enter code here
+npx sequelize-cli model:generate --name AuthorGenre --attributes authorId:integer,genreId:integer
 ```
 
 ## Migration File Code
