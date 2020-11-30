@@ -8,12 +8,12 @@
 ---
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
+* User Authentication So user don't get logged out page to page 
 * Users can't use certain features without logging in
 
 
 ## 3. Books
 ---
-* Image of the book cover
 * Link to page about the book / GET from Book Table
 * Shows Reviews (only place that shows reviews)
 * An aggregate rating is displayed on the books page
@@ -32,14 +32,15 @@
 ---
 * On your review in "comments section", your rating is displayed
 * Would display text that each user writes
-* Would display user profile picture (?)
 * Order by most recent
 
 ## 7. Read Status (will read, have read, etc.)
 ---
+*read status*
 
 ## POSSIBLE FEATURES
 ---
+* **Bonus:** Review Would display user profile picture (?)
 * **Bonus:** Sorting into Genre Lists
 * **Bonus:** Search across multiple models
 * **Bonus:** Tags
