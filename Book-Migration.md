@@ -1,12 +1,3 @@
-```javascript
-const thisIsSomeCode(code) {
-const content = `${enter your content into these boxes}`;
-return content;
-}
-
-console.log(thisIsSomeCode());
-```
-
 # Database Migrations
 ---
 ## Books Migration Generate Code
