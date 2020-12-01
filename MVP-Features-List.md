@@ -4,7 +4,7 @@
 
 ---
 
-- Hosted on a live link that never sleeps
+- [ ] Hosted on a live link that never sleeps
 
 ## 2. New account creation
 
