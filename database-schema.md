@@ -597,14 +597,14 @@
 
 <tr>
 <td class="org-left">`name`</td>
-<td class="org-left">string</td>
+<td class="org-left">string(100)</td>
 <td class="org-left">not null, unique</td>
 </tr>
 
 
 <tr>
 <td class="org-left">`location`</td>
-<td class="org-left">string</td>
+<td class="org-left">string(100)</td>
 <td class="org-left">not null</td>
 </tr>
 
