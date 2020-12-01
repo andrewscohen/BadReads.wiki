@@ -166,9 +166,9 @@
 </tbody>
 </table>
 
--   Unique index on \`[name, email]\`.
--   Sequelize \`hasMany\` \`UserBooks\` association.
--   Sequelize \`\` \`\` association.
+-   Unique index on `[name, email]`.
+-   Sequelize `hasMany` `UserBooks` association.
+-   Sequelize `hasMany` `Friends` association.
 
 
 <a id="orgb04866c"></a>
@@ -223,8 +223,8 @@
 </tbody>
 </table>
 
--   Sequelize \`hasMany\` \`BookAuthors\` association.
--   Sequelize \`hasMany\` \`AuthorGenres\` association.
+-   Sequelize `hasMany` `BookAuthors` association.
+-   Sequelize `hasMany` `AuthorGenres` association.
 
 
 <a id="org7663ec9"></a>
@@ -279,8 +279,8 @@
 </tbody>
 </table>
 
--   Sequelize \`hasMany\` \`AuthorGenres\` association.
--   Sequelize \`hasMany\` \`BookGenres\` association.
+-   Sequelize `hasMany` `AuthorGenres` association.
+-   Sequelize `hasMany` `BookGenres` association.
 
 
 <a id="org120d42c"></a>
@@ -363,11 +363,11 @@
 </tbody>
 </table>
 
--   \`userId\` references \`Users\` table.
--   \`bookId\` references \`Books\` table.
--   Sequelize \`belongsTo\` \`Users\` association.
--   Sequelize \`belongsTo\` \`Books\` association.
--   Sequelize \`status\` \`isIn[haveRead, reading, wantToRead]\` validation.
+-   `userId` references `Users` table.
+-   `bookId` references `Books` table.
+-   Sequelize `belongsTo` `Users` association.
+-   Sequelize `belongsTo` `Books` association.
+-   Sequelize `status` `isIn[haveRead, reading, wantToRead]` validation.
 
 
 <a id="orgb8c3658"></a>
@@ -429,10 +429,10 @@
 </tbody>
 </table>
 
--   \`authorId\` references \`Authors\` table.
--   \`genreId\` references \`Genres\` table.
--   Sequelize \`belongsTo\` \`Authors\` association.
--   Sequelize \`belongsTo\` \`Genres\` association.
+-   `authorId` references `Authors` table.
+-   `genreId` references `Genres` table.
+-   Sequelize `belongsTo` `Authors` association.
+-   Sequelize `belongsTo` `Genres` association.
 
 
 <a id="org9a1ac76"></a>
@@ -494,10 +494,10 @@
 </tbody>
 </table>
 
--   \`bookId\` references \`Books\` table.
--   \`genreId\` references \`Genres\` table.
--   Sequelize \`belongsTo\` \`Books\` association.
--   Sequelize \`belongsTo\` \`Genres\` association.
+-   `bookId` references `Books` table.
+-   `genreId` references `Genres` table.
+-   Sequelize `belongsTo` `Books` association.
+-   Sequelize `belongsTo` `Genres` association.
 
 
 <a id="org48a5ca7"></a>
@@ -559,10 +559,10 @@
 </tbody>
 </table>
 
--   \`bookId\` references \`Books\` table.
--   \`authorId\` references \`Authors\` table.
--   Sequelize \`belongsTo\` \`Books\` association.
--   Sequelize \`belongsTo\` \`Authors\` association.
+-   `bookId` references `Books` table.
+-   `authorId` references `Authors` table.
+-   Sequelize `belongsTo` `Books` association.
+-   Sequelize `belongsTo` `Authors` association.
 
 
 <a id="org70d76eb"></a>
@@ -624,8 +624,8 @@
 </tbody>
 </table>
 
--   Unique index on \`name\`.
--   Sequelize \`hasMany\` \`Books\` association.
+-   Unique index on `name`.
+-   Sequelize `hasMany` `Books` association.
 
 
 <a id="org8e2cafe"></a>
@@ -687,7 +687,7 @@
 </tbody>
 </table>
 
--   \`userId\` references \`Users\` table.
--   \`friendId\` references \`Users\` table.
--   Sequelize \`hasMany\` \`Users\` association.
+-   `userId` references `Users` table.
+-   `friendId` references `Users` table.
+-   Sequelize `hasMany` `Users` association.
 
