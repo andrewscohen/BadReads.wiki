@@ -10,22 +10,19 @@
 
 ---
 
-- Client side
-
-  - view page
+#### Client Side
     - form that will take username, email, password, confirm password
     - send this form information to the server
     - also takes a hidden csrf value
 
-- Server side
+#### Server Side
+   - route that sends a GET request that renders the view page
+   - route that sends a POST request to add the form data to the database
+   - send a query to the database to check if the email provided is unique and valid
+   - encrypt and salt the user password
+   - add csurfProtection
 
-  - route that sends a GET request that renders the view page
-  - route that sends a POST request to add the form data to the database
-  - send a query to the database to check if the email provided is unique and valid
-  - encrypt and salt the user password
-  - add csurfProtection
-
-- Database side
+#### Database Side
   - receive information from the server checks if information is unique when needed
   - adds a new entry to the User table
 
