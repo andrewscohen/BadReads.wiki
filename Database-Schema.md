@@ -6,19 +6,24 @@
 ---
 
 | **Name**      | **DataType** 	| **Details**  	|
-|--------------	|----------	|----------	|
+|-------------------|-------------|-------------|
 | `id`           	| integer  	| not null, primary key       	|
 | `name`         	| string   	| not null 	|
 | `description`  	| text     	|          	|
 | `releaseDate`  	| date     	| not null 	|
 | `pageCount`    	| integer  	| not null 	|
-| `publisherId`  	| integer  	| not null, ref: (publisher(id)) 	|
-| `bookAuthorId` 	| integer  	| not null, ref: (bookAuthor(id))	|
-| `bookGenreId`  	| integer  	| not null , ref: (bookGenre(id))	|
-| `createdAt`  	| datetime  	| not null |
-| `updatedAt`  	| datetime  	| not null |
+| `publisherId`  	| integer  	| not null    |
+| `bookAuthorId` 	| integer  	| not null    |
+| `bookGenreId`  	| integer  	| not null    |
+| `createdAt`  	  | datetime  	| not null    |
+| `updatedAt`       | datetime  	| not null    |
 
-* 
+- `publisherId` references `Publishers` table.
+- `bookAuthorId` references `BookAuthors` table.
+- `bookGenreId`references `BookGenres` table.
+- Sequelize `belongsTo` `Publishers` association.
+- Sequelize  `belongsToMany` `BookAuthors` association.
+- Sequelize `belongsToMany` `BookGenres` association.
 
 
 
