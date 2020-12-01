@@ -5,6 +5,11 @@
 ---
 
 - [X] Hosted on a live link that never sleeps
+- [ ] a task list item
+- [ ] list syntax required
+- [ ] normal **formatting**, @mentions, #1234 refs
+- [ ] incomplete
+- [x] completed
 
 ## 2. New account creation
 
