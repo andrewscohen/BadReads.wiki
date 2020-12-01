@@ -1,3 +1,5 @@
+# Visual
+![Database schema](https://user-images.githubusercontent.com/67562159/100699955-4c06dc00-336a-11eb-9aa7-77260a168f16.png)
 
 # Table of Contents
 
