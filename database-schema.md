@@ -94,10 +94,10 @@
 </tbody>
 </table>
 
--   \`publisherId\` references \`Publishers\` table.
--   Sequelize \`belongsTo\` \`Publishers\` association.
--   Sequelize  \`hasMany\` \`BookAuthors\` association.
--   Sequelize \`hasMany\` \`BookGenres\` association.
+-   `publisherId` references `Publishers` table.
+-   Sequelize `belongsTo` `Publishers` association.
+-   Sequelize  `hasMany` `BookAuthors` association.
+-   Sequelize `hasMany` `BookGenres` association.
 
 
 <a id="org3c27f31"></a>
