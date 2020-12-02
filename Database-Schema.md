@@ -134,21 +134,21 @@
 
 <tr>
 <td class="org-left">`name`</td>
-<td class="org-left">string(100)</td>
+<td class="org-left">string(250)</td>
 <td class="org-left">not null, unique</td>
 </tr>
 
 
 <tr>
 <td class="org-left">`email`</td>
-<td class="org-left">string(100)</td>
+<td class="org-left">string(250)</td>
 <td class="org-left">not null, unique</td>
 </tr>
 
 
 <tr>
 <td class="org-left">`password`</td>
-<td class="org-left">bytea</td>
+<td class="org-left">bytea(250)</td>
 <td class="org-left">not null</td>
 </tr>
 
@@ -591,14 +591,14 @@
 
 <tr>
 <td class="org-left">`name`</td>
-<td class="org-left">string(100)</td>
+<td class="org-left">string(250)</td>
 <td class="org-left">not null, unique</td>
 </tr>
 
 
 <tr>
 <td class="org-left">`location`</td>
-<td class="org-left">string(100)</td>
+<td class="org-left">string(250)</td>
 <td class="org-left">not null</td>
 </tr>
 
