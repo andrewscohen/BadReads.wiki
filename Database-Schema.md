@@ -261,7 +261,7 @@
 
 <tr>
 <td class="org-left">`name`</td>
-<td class="org-left">string(100)</td>
+<td class="org-left">string(250)</td>
 <td class="org-left">not null</td>
 </tr>
 
